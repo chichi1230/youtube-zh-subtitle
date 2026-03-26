@@ -2,7 +2,7 @@
 
 Chrome 浏览器扩展，自动将 YouTube 英文字幕实时翻译为中文，叠加显示在视频上。
 
-![screenshot](screenshot.png)
+Chrome extension that automatically translates YouTube English subtitles into Chinese in real time. Free, no API key required.
 
 ## 功能
 
