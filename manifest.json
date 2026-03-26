@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube 中文字幕",
+  "version": "1.0.0",
+  "description": "自动将 YouTube 英文字幕翻译为中文显示",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://translate.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube 中文字幕"
+  }
+}
